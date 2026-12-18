@@ -67,4 +67,4 @@ They might also work 3D printed in plastic, at lower cost, but this has not been
 
 The grinders and these instructions were made by Stephen Holtz in the group of [Prof. Rachel Wilson](https://wilson.hms.harvard.edu/) at Harvard Medical School. If you use them, you can cite this repository as:
 
-**Holtz SL** (2024). *Treadmill ball grinders: CAD files and instructions for making small foam spherical treadmills for fly VR.* <https://github.com/wilson-lab/treadmill-ball-grinders>
+**Holtz SL** (2026). *Treadmill ball grinders: CAD files and instructions for making small foam spherical treadmills for fly VR.* <https://github.com/wilson-lab/treadmill-ball-grinders>
