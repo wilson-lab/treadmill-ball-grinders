@@ -62,3 +62,9 @@ Each grinder is an aluminum rod with a stepped cup in its end. The corners of th
 The two grinders are made to be CNC machined on a lathe. So far they have been made by Protolabs, with good results, in Aluminum 6061-T651 with the finish "Edges broken (tool marks visible)".
 
 They might also work 3D printed in plastic, at lower cost, but this has not been tested.
+
+## How to Cite
+
+The grinders and these instructions were made by Stephen Holtz in the group of [Prof. Rachel Wilson](https://wilson.hms.harvard.edu/) at Harvard Medical School. If you use them, you can cite this repository as:
+
+**Holtz SL** (2024). *Treadmill ball grinders: CAD files and instructions for making small foam spherical treadmills for fly VR.* <https://github.com/wilson-lab/treadmill-ball-grinders>
