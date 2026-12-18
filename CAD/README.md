@@ -28,3 +28,23 @@ Revision 1 rebuilds the two designs in `versions/v0.1/`: the fine grinder's sock
 | `edge_r` | 0.25 | 0.5 | radius on the rod's ends and on the channels' or the cutaway's edges |
 
 Each design was checked against Onshape's STEP export of v0.1. The fine grinder has the same 120 faces and the same volume, 6573.0182 mm³. The coarse grinder measures 13629.4275 mm³ against 13629.4319 mm³: its surfaces have the same sizes and positions, but SolidCraft blends the two corners where three edge radii meet with a different patch, so it has 22 faces to Onshape's 21.
+
+### The grinding sequence
+
+`versions/r1/grinding-sequence.sc` is the design that `media/grinding-sequence.png` is rendered from. It links the two grinder designs, so it shows them as they are now, and stands the foam between them as three bodies of its own: the trimmed cube, the ball the coarse grinder leaves and the finished ball. Keep it in the same folder as the grinders, since it finds them there.
+
+| Parameter | Value | What it is |
+|---|---|---|
+| `blank_side` | 11 | side of the foam cube that is cut first |
+| `edge_trim` | 2.5 | width trimmed off each face along every edge of the cube |
+| `corner_reach` | 6.4 | distance from the cube's centre to the flat trimmed on each corner |
+| `coarse_ball_d` | 10 | diameter of the ball the coarse grinder leaves, its `ball_d` |
+| `finished_ball_d` | 9 | diameter of the finished ball, the fine grinder's `ball_d` |
+
+The cube is trimmed by hand, so `edge_trim` and `corner_reach` only draw a likely shape.
+
+The design holds the colours and a render setup named `sequence`: the camera, the picture's size and the ground. `render_grinding_sequence.py` makes the picture from it: SolidCraft's path tracer renders the setup with 2048 samples under its built-in environment `HDR-001`, "Neutral side softbox", and the view's edge lines are laid over the render. Run it after a design changes, with SolidCraft's `solidcraft-cli` on the PATH:
+
+```
+uv run CAD/render_grinding_sequence.py
+```

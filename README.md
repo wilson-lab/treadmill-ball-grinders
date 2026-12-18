@@ -1,16 +1,20 @@
 Treadmill Ball Grinders
 ===
 
-**In progress: versioned documentation for ease of sharing.**
+![A foam ball at each stage of grinding, between the two grinders](media/grinding-sequence.png)
+
+How to make a 9 mm foam ball for a spherical treadmill, and the two grinders that shape it. From left to right in the picture: the foam cube after trimming with a razor blade, the coarse grinder, the ball as it leaves the coarse grinder, the fine grinder, and the finished ball.
+
+The grinders' CAD files, and the design the picture is rendered from, are in [CAD](CAD/README.md).
 
 ## Spherical Treadmill Fabrication
 
 ### Materials
 ![materials](media/materials.png)
-* Foam - FR-4615 from General plastics
+* Foam: FR-4615 from General Plastics
 * Razor blade
 * 'Coarse' and 'fine' foam sphere grinders
-* Calipers capable of tenths of milimeters
+* Calipers that read tenths of a millimeter
 * Soft foam pad
 * Ball holder and air regulator
 * Black paint or a paint pen (optional)
@@ -18,38 +22,40 @@ Treadmill Ball Grinders
 * Face mask (optional)
 
 ### Notes
-* Wearing gloves can be helpful to avoid pressing oils from your fingers into the ball, which make the ball harder to grind.
-* Wear a face mask to avoid breathing in the dust as you grind, and wipe up excess foam afterwards.
+* Gloves keep the oils from your fingers out of the ball. Oils make the ball harder to grind.
+* Wear a face mask to avoid breathing in the dust as you grind, and wipe up the foam dust afterwards.
 
 ### Fabrication Steps
-1. **Cut a cube foam starting matrial.** Cut a cube (carefully) of the FR-4615 foam that is around ~11mm on each side using a razor blade.
-	* It can be helpful to mark out the edges with a fine-tipped marker first, then cut into them (the marks will be ground away before the end).
-1. **Trim the cube of foam.** Using the razor blade, trim down the sharp edges and corners of the cube to make it more spherical (e.g. the way you might peel a grapefruit's skin). 
-	* Doing more of this trimming into a spherical shape here will make the next step easier. You should get a sense for it as you try the next step if you’ve done enough.
-1. **Begin grinding the trimmed cube.** Place the trimmed material into the coarse (bigger) grinder that has a diameter of ~11.5 mm and start grinding down the cube. To do this:
-	* Place the ball in the “cup" of the grinder and then grind it down by rolling it “away” from you with your thumb and forefinger. Apply enough force for the grooves in the cup to cut away the edges of the ball.
-	* The initial grinds as the cube molds into a sphere require more force, and you will notice big chunks chipping off the foam.
-	* You can roll it a bit to remove material, then take it out, rotate it a bit, and do it again on another face. It will eventually become much easier to move as it becomes more sphere-like. 
-	* As the cube transforms into a sphere, use gentle force to avoid big chips that can leave deep dents or compress the foam.
-	* Continue massaging the ball into the metal grinder while continuously moving the ball around to allow for all surfaces to get shaved down evenly. Keep doing this until hardly any material is being taken away and the ball appears smooth.
-	* You’ll need to periodically knock the dust out of the grinder, so it ends up being: roll a bit, knock out the dust, rotate ball position, roll a bit… and so on.
-1. **Grind the sphere to near its target size.** Move to the smaller spherical grinder when the ball is ~9.2 mm diameter and fits into the fine (smaller) grinder. 
-	* Continue massaging the ball to allow for even shaving across the entire surface of the sphere. 
-	* When the ball is close to its final size, switch to rolling the ball around on the surface of the soft foam pad. Keep the ball secured in the metal grinder, but be careful, the ball may jump off the foam. Note this step is to help ensure the ball finishes with very even shaving.
-1. **Test ball performance as you finish grinding**. As the ball gets closer to 9mm start putting the ball on the ball holder with ~50-100mL/min of air and watching its behavior. 
-	* The final diameter of the ball is ~9mm, _but we recommend starting to test when it is slightly larger to avoid overshooting._ 
-	* Guidelines for what to look for when the ball is levitating on the air cushion:
-		* The ball should fit snugly in the ball holder and bob gently.
-		* The ball should not wobble from side to side, this indicates the ball is too small.
-		* The ball should spin freely in circles when nudged with a feather, this indicates there is no friction from the holder.
-	* The ball might pass all the check points, but ultimately the flies must decide if they like it or not.
-1. **(optional) Add markings to the ball for tracking** Once the ball is the final desired size, use the black acrylic paint or paint pen to mark the surface of the ball for behavioral tracking (e.g. a camera and FicTrac)
-	* Ensure that every view angle of the ball has a unique pattern on it.
-	* Numbers and letters are generally good, or spots of different sizes and shapes. 
-	* Sharpie will also work for marking the ball but will have much less contrast under IR compared to the black paint. 
-	* NOTE: if you grind the ball down after applying the markings, you will smear them and reduce the contrast.
+1. **Cut a cube of foam.** With the razor blade, carefully cut a cube of the FR-4615 foam that is about 11 mm on each side.
+	* It can help to mark the edges with a fine-tipped marker first, then cut along the marks. The marks are ground away before the end.
+1. **Trim the cube.** With the razor blade, trim the sharp edges and corners off the cube to make it rounder, the way you might peel a grapefruit.
+	* The more you trim here, the easier the next step is. Once you have tried the next step you will know how much is enough.
+1. **Grind the trimmed cube into a sphere.** Put the trimmed foam in the cup of the coarse (bigger) grinder, which is about 10 mm across, and grind it down:
+	* Roll the foam "away" from you in the cup with your thumb and forefinger. Press hard enough for the steps in the cup to cut the foam's edges away.
+	* The first grinds, as the cube becomes a sphere, take more force, and big chunks will chip off the foam.
+	* Roll it a little to remove material, take it out, turn it, and grind another face. It gets much easier to roll as it gets rounder.
+	* As the cube becomes a sphere, press gently. Big chips can leave deep dents or compress the foam.
+	* Keep working the ball in the grinder, turning it all the time so that every part of its surface is shaved evenly, until hardly any material comes away and the ball looks smooth.
+	* Knock the dust out of the grinder now and then. The rhythm becomes: roll a bit, knock out the dust, turn the ball, roll a bit, and so on.
+1. **Grind the sphere to near its final size.** Move to the fine (smaller) grinder when the ball is about 9.2 mm in diameter and fits into it.
+	* Keep working the ball so that the whole surface is shaved evenly.
+	* When the ball is close to its final size, hold it in the grinder and roll it on the soft foam pad instead. Take care, as the ball may jump off the pad. This helps the ball finish with a very even surface.
+1. **Test the ball as you finish grinding.** As the ball gets close to 9 mm, start putting it on the ball holder with about 50-100 mL/min of air and watching how it behaves.
+	* The final diameter is about 9 mm, _but start testing when the ball is slightly larger, so that you do not overshoot._
+	* What to look for while the ball floats on the air cushion:
+		* The ball fits snugly in the holder and bobs gently.
+		* The ball does not wobble from side to side. A wobble means the ball is too small.
+		* The ball spins freely when nudged with a feather. This means the holder adds no friction.
+	* A ball can pass every check, but in the end the flies decide whether they like it.
+1. **(optional) Mark the ball for tracking.** Once the ball is its final size, mark its surface with the black acrylic paint or the paint pen for behavioral tracking (e.g. a camera and FicTrac).
+	* Give every view of the ball a pattern of its own.
+	* Numbers and letters work well, as do spots of different sizes and shapes.
+	* Sharpie also works, but has much less contrast under IR than the black paint.
+	* NOTE: grinding the ball after marking it smears the marks and lowers their contrast.
 
 ## Grinders
+
+Each grinder is an aluminum rod with a stepped cup in its end. The corners of the steps all touch one sphere, 10 mm across in the coarse grinder and 9 mm in the fine grinder, and they cut the foam down to it.
 
 ![coarse](media/coarse_with_ball.png)
 
@@ -57,7 +63,6 @@ Treadmill Ball Grinders
 
 ### Grinder Fabrication
 
-There are two components to be machined, a 'fine' and 'coarse' grinder. They were made to be CNC machined with a lathe. So far they have been outsourced to Protolabs with good results. Using Aluminum 6061-T651 with "Edges broken (tool marks visible)” works well.
+The two grinders are made to be CNC machined on a lathe. So far they have been made by Protolabs, with good results, in Aluminum 6061-T651 with the finish "Edges broken (tool marks visible)".
 
-It is possible they’d work as 3D printed plastic (at reduced cost) but this has not yet been tested.
-
+They might also work 3D printed in plastic, at lower cost, but this has not been tested.
