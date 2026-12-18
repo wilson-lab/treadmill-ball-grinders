@@ -57,10 +57,6 @@ The grinders' CAD files, and the design the picture is rendered from, are in [CA
 
 Each grinder is an aluminum rod with a stepped cup in its end. The corners of the steps all touch one sphere, 10 mm across in the coarse grinder and 9 mm in the fine grinder, and they cut the foam down to it.
 
-![coarse](media/coarse_with_ball.png)
-
-![fine](media/fine_with_ball.png)
-
 ### Grinder Fabrication
 
 The two grinders are made to be CNC machined on a lathe. So far they have been made by Protolabs, with good results, in Aluminum 6061-T651 with the finish "Edges broken (tool marks visible)".
